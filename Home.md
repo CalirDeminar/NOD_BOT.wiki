@@ -47,7 +47,7 @@ Updates the consumption rate of structure A to value B
 ### !listStructures:
 Get a list of all currently stored structures
 
-### ## !udpateFuel A C:
+### !udpateFuel A C:
 Update the amount of fuel C stored in structure A
 
 ### !fuelReport:
