@@ -5,26 +5,26 @@ NOD-BOT Commands:
 ### !upTime: 
 Get the length of time the bot has been running (without a crash)
 
-### !kills X
+### !kills X:
 Get the total isk killed this month by corp X
 
 
-### !ships X
+### !ships X:
 Get a ship activity breakdown of corp X
 
-### !stats X
+### !stats X:
 Get historical fleet size statistics of corp x
 
-### !intel X
+### !intel X:
 Combined call of kills, ships and stats, for corp X
 
-### !pc Y
+### !pc Y:
 Price check item Y at Jita
 
-### !fuel
+### !fuel:
 Get a price breakdown of fuel block prices at Amarr and Jita
 
-### !fit Z X
+### !fit Z X:
 Get a zkillboard link to the last lossmail of ship Z from corp X
 
 ## key: 
@@ -38,19 +38,19 @@ Z - Ship name
 
 ## Fuel Commands:
 
-!addStructure A B
+!addStructure A B:
 Adds structure A to the structure list with consumption rate of B
 
-!udpateStructure A B
+!udpateStructure A B:
 Updates the consumption rate of structure A to value B
 
-!listStructures
+!listStructures:
 Get a list of all currently stored structures
 
-!udpateFuel A C
+!udpateFuel A C:
 Update the amount of fuel C stored in structure A
 
-!fuelReport
+!fuelReport:
 Get a list of all structures and their expected fueled time remaining
 
 ## key:
