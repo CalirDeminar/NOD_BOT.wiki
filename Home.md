@@ -38,19 +38,19 @@ Z - Ship name
 
 ## Fuel Commands:
 
-!addStructure A B:
+### !addStructure A B:
 Adds structure A to the structure list with consumption rate of B
 
-!udpateStructure A B:
+### !udpateStructure A B:
 Updates the consumption rate of structure A to value B
 
-!listStructures:
+### !listStructures:
 Get a list of all currently stored structures
 
-!udpateFuel A C:
+### ## !udpateFuel A C:
 Update the amount of fuel C stored in structure A
 
-!fuelReport:
+### !fuelReport:
 Get a list of all structures and their expected fueled time remaining
 
 ## key:
