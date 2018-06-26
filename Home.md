@@ -8,9 +8,11 @@ Get the length of time the bot has been running (without a crash)
 ### !kills X:
 Get the total isk killed this month by corp X
 
-
 ### !ships X Y:
 Get a top X ship activity breakdown of corp Y
+
+### !fit Z X:
+Get a zkillboard link to the last lossmail of ship Z from corp X
 
 ### !stats X:
 Get historical fleet size statistics of corp x
@@ -23,9 +25,6 @@ Price check item Y at Jita
 
 ### !fuel:
 Get a price breakdown of fuel block prices at Amarr and Jita
-
-### !fit Z X:
-Get a zkillboard link to the last lossmail of ship Z from corp X
 
 ## key: 
 X - corp identifier
