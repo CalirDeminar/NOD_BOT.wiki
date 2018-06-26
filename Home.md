@@ -9,8 +9,8 @@ Get the length of time the bot has been running (without a crash)
 Get the total isk killed this month by corp X
 
 
-### !ships X:
-Get a ship activity breakdown of corp X
+### !ships X Y:
+Get a top X ship activity breakdown of corp Y
 
 ### !stats X:
 Get historical fleet size statistics of corp x
