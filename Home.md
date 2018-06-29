@@ -1,9 +1,11 @@
 NOD-BOT Commands:
 
-## Normal Member Commands:
+## Bot Commands:
 
 ### !upTime: 
 Get the length of time the bot has been running (without a crash)
+
+## Zkillboard Commands:
 
 ### !kills X:
 Get the total isk killed this month by corp X
@@ -20,13 +22,7 @@ Get historical fleet size statistics of corp x
 ### !intel X:
 Combined call of kills, ships and stats, for corp X
 
-### !pc Y:
-Price check item Y at Jita
-
-### !fuel:
-Get a price breakdown of fuel block prices at Amarr and Jita
-
-## key: 
+### key: 
 X - corp identifier
     X must be the corp name or corp tag
     X cannot contain contain - character
@@ -34,6 +30,16 @@ X - corp identifier
 Y - Item name
 
 Z - Ship name
+
+## Market Commands
+
+### !pc Y:
+Price check item Y at Jita
+
+### !fuel:
+Get a price breakdown of fuel block prices at Amarr and Jita
+
+
 
 ## Fuel Commands:
 
