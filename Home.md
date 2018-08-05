@@ -28,15 +28,6 @@ Get historical fleet size statistics of corp x
 ### !intel X:
 Combined call of kills, ships and stats, for corp X
 
-### key: 
-X - corp identifier
-    X must be the corp name or corp tag
-    X cannot contain contain - character
-
-Y - Item name
-
-Z - Ship name
-
 ## Market Commands
 
 ### !pc Y:
@@ -63,8 +54,3 @@ Update the amount of fuel C stored in structure A
 
 ### !fuelReport:
 Get a list of all structures and their expected fueled time remaining
-
-## key:
-A - structure identifier
-
-B - structure fuel consumption per day
