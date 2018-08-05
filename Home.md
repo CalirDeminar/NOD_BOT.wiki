@@ -5,6 +5,12 @@ NOD-BOT Commands:
 ### !upTime: 
 Get the length of time the bot has been running (without a crash)
 
+### !rolled X
+Reset the rolled out clock to now, marking the entry with the name X
+
+### !lastRolled
+Get the number of days since the last pilot was rolled out
+
 ## Zkillboard Commands:
 
 ### !kills X:
