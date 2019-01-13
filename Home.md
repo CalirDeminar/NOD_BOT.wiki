@@ -37,20 +37,3 @@ Price check item Y at Jita
 Get a price breakdown of fuel block prices at Amarr and Jita
 
 
-
-## Fuel Commands:
-
-### !addStructure A B:
-Adds structure A to the structure list with consumption rate of B
-
-### !udpateStructure A B:
-Updates the consumption rate of structure A to value B
-
-### !listStructures:
-Get a list of all currently stored structures
-
-### !udpateFuel A C:
-Update the amount of fuel C stored in structure A
-
-### !fuelReport:
-Get a list of all structures and their expected fueled time remaining
